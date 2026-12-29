@@ -19,7 +19,7 @@ Une note est calculée en fin de série de manipulation. En contest, un bilan do
 
 > ⚠️ **Débranche la sortie du keyer vers le poste avant de t'entraîner**, sinon tu passes en émission.
 
-Clique sur le bouton bleu **Contest** :
+Clique sur **Contest**, à gauche :
 
 | Qui | Message |
 |---|---|
@@ -33,13 +33,13 @@ Clique sur le bouton bleu **Contest** :
 - `F4GOP` est remplacé par ton indicatif, réglé dans `config.cfg`.
 - `?` ou `AGN` fait répéter la station. Si tu passes un mauvais call, elle répète le sien ; un mauvais numéro, elle répond `NR?`.
 - L'indicatif et le numéro de la station s'affichent à la fin du QSO. Le bouton **Afficher** les montre avant.
-- Les stations transmettent à la vitesse du keyer. Les curseurs **Esp car** et **Esp mot** espacent leurs lettres et leurs mots, en contest comme en QSO clair français.
+- Les stations transmettent à la vitesse du keyer. Les curseurs **Espace lettres** et **Espace mots** espacent leurs lettres et leurs mots, en contest comme en QSO clair français.
 
 ## QSO en clair français
 
 > ⚠️ Là aussi, débranche la sortie du keyer vers le poste.
 
-Clique sur le bouton bleu **QSO clair français** et lance `CQ CQ DE F4GOP K`. La station répond, puis donne son report, sa ville et son prénom, et ensuite son poste, son antenne et la météo.
+Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La station répond, puis donne son report, sa ville et son prénom, et ensuite son poste, son antenne et la météo.
 
 - Ton texte est libre : la station répond quand tu termines par `K`, séparé du mot d'avant.
 - Si tu envoies `NOM DENIS`, elle t'appelle par ton prénom.
@@ -88,7 +88,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, driven 
 
 > ⚠️ **Disconnect the keyer output from your transceiver before practising**, or you will transmit.
 
-Click the blue **Contest** button. Send `CQ TEST DE <your call> K`, then `<their call> 5NN 001`, then `73 TU`; the station answers `TU`. Send `?` or `AGN` for a repeat. The station repeats its call if you send it wrong, and sends `NR?` if your serial number is wrong.
+Click **Contest** on the left. Send `CQ TEST DE <your call> K`, then `<their call> 5NN 001`, then `73 TU`; the station answers `TU`. Send `?` or `AGN` for a repeat. The station repeats its call if you send it wrong, and sends `NR?` if your serial number is wrong.
 
 ### Installation
 
