@@ -33,7 +33,7 @@ Clique sur le bouton bleu **Contest** :
 - `F4GOP` est remplacé par ton indicatif, réglé dans `config.cfg`.
 - `?` ou `AGN` fait répéter la station. Si tu passes un mauvais call, elle répète le sien ; un mauvais numéro, elle répond `NR?`.
 - L'indicatif et le numéro de la station s'affichent à la fin du QSO. Le bouton **Afficher** les montre avant.
-- Les stations transmettent à la vitesse du keyer.
+- Les stations transmettent à la vitesse du keyer. Les curseurs **Esp car** et **Esp mot** espacent leurs lettres et leurs mots, en contest comme en QSO clair français.
 
 ## QSO en clair français
 
