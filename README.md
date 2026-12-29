@@ -18,7 +18,7 @@ Une note est calculée en fin de série de manipulation. En contest, un bilan do
 
 > ⚠️ **Débranche la sortie du keyer vers le poste avant de t'entraîner**, sinon tu passes en émission.
 
-Menu **Exercices de ... > Contest**, puis **Démarrer** :
+Clique sur le bouton bleu **Contest**, puis sur **Démarrer** :
 
 | Qui | Message |
 |---|---|
@@ -76,7 +76,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, driven 
 
 > ⚠️ **Disconnect the keyer output from your transceiver before practising**, or you will transmit.
 
-Menu **Exercices de ... > Contest**, then **Démarrer** (start). Send `CQ TEST DE <your call> K`, then `<their call> 5NN 001`, then `73`. Send `?` or `AGN` for a repeat. The station repeats its call if you send it wrong, and sends `NR?` if your serial number is wrong.
+Click the blue **Contest** button, then **Démarrer** (start). Send `CQ TEST DE <your call> K`, then `<their call> 5NN 001`, then `73`. Send `?` or `AGN` for a repeat. The station repeats its call if you send it wrong, and sends `NR?` if your serial number is wrong.
 
 ### Installation
 
