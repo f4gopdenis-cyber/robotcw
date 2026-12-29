@@ -1,0 +1,28 @@
+# Publie automatiquement une version quand le numéro "tag" de config.cfg change.
+name: Publier RobotCW
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: publication
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer la version si elle n'existe pas encore
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          v=$(sed -n 's/^tag *= *\([0-9][0-9.]*\).*/\1/p' config.cfg)
+          test -n "$v"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v est déjà publiée"; exit 0; fi
+          mkdir -p sortie/RobotCW
+          cp RobotCW.exe calls.txt mots.txt prefix.txt citations.txt config.cfg sortie/RobotCW/
+          sed -i 's/\r$//; s/$/\r/' sortie/RobotCW/*.txt sortie/RobotCW/config.cfg
+          (cd sortie && zip -qr RobotCW.zip RobotCW)
+          git log -1 --format=%B > notes.md
+          gh release create "v$v" RobotCW.exe sortie/RobotCW.zip \
+            --target "$GITHUB_SHA" --title "RobotCW $v" --notes-file notes.md
