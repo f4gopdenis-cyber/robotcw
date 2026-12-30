@@ -4,7 +4,7 @@
 
 **Français** · [English](#english)
 
-Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, piloté par un keyer K3NG connecté en port série.
+Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, avec un keyer K3NG connecté en port série ou une clé branchée au PC par un Digispark.
 
 **[⬇ Télécharger RobotCW pour Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest)** : prendre `RobotCW.zip`.
 
@@ -18,6 +18,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
 - **Statistiques** (nouveau) : le score, la vitesse, le temps et les résultats de ta session d'entraînement.
 - **Couleurs néon** (nouveau) : vert, bleu, violet, rose, orange ou citron, au choix dans **Réglages**.
+- **Digispark** (nouveau) : ta clé se branche au PC par un Digispark, sans keyer K3NG.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
 
@@ -81,9 +82,18 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 - Si tu réponds à un mauvais indicatif, la station te redonne le sien.
 - Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
 
+## Clé branchée par un Digispark
+
+Dans **Réglages**, ouvre le menu **Keyer ou Digispark** et choisis **DIGISPARK**. Le son sort du PC et la vitesse se règle dans RobotCW.
+
+- Choisis **Clé double (palettes)** ou **Pioche (clé droite)**.
+- Appuie sur ta clé : RobotCW affiche qu'elle est bien reçue. Sinon, ou si points et traits sont inversés, clique sur **Régler ma clé** et suis les deux consignes.
+- Le Digispark doit contenir un programme d'interface pour clé, qui se présente comme un clavier (Ctrl gauche et Ctrl droit) ou comme un appareil MIDI (notes 1 et 2, ou 0 pour une pioche).
+- En mode clavier, la clé n'agit que si la fenêtre de RobotCW est au premier plan.
+
 ## Installation
 
-Il faut Windows et un keyer K3NG relié au PC (USB-série ou port COM).
+Il faut Windows, et un keyer K3NG relié au PC (USB-série ou port COM) ou une clé branchée par un Digispark.
 
 1. Télécharge `RobotCW.zip` et décompresse-le.
 2. Branche ton keyer et lance `RobotCW.exe`.
@@ -105,7 +115,7 @@ F4GOP
 
 ## English
 
-Morse code (CW) sending, copying and contest trainer for radio amateurs, driven by a K3NG keyer connected over a serial port.
+Morse code (CW) sending, copying and contest trainer for radio amateurs, with a K3NG keyer connected over a serial port, or a key plugged into the PC through a Digispark.
 
 **[⬇ Download RobotCW for Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest)**: get `RobotCW.zip`. The program's interface is in French.
 
@@ -119,6 +129,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, driven 
 - **Traditional CW QSO** (*QSO CW traditionnel*, new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
 - **Statistics** (*Statistiques*, new): score, speed, time and results of your training session. The figures start again from zero when you close the program.
 - **Neon colours** (new): green, blue, purple, pink, orange or lime, chosen in **Réglages** (settings).
+- **Digispark** (new): plug your paddle or straight key into the PC through a Digispark, no K3NG keyer needed. Pick **DIGISPARK** in **Réglages**. It must run a key-interface sketch that acts as a keyboard (left/right Ctrl) or as a MIDI device (notes 1 and 2, or 0 for a straight key).
 
 ### Contest mode
 
@@ -128,7 +139,7 @@ Click **Contest** on the left. Send `CQ TEST DE <your call> K`, then `<their cal
 
 ### Installation
 
-You need Windows and a K3NG keyer connected to the PC (USB-serial or COM port).
+You need Windows, and a K3NG keyer connected to the PC (USB-serial or COM port) or a key plugged in through a Digispark.
 
 1. Download `RobotCW.zip` and unzip it.
 2. Plug in your keyer and run `RobotCW.exe`.
