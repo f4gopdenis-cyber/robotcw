@@ -17,7 +17,8 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
 - **Statistiques** (nouveau) : le score, la vitesse, le temps et les résultats de ta session d'entraînement.
-- **Couleurs néon** (nouveau) : vert, bleu, violet, rose, orange ou citron, au choix dans **Réglages**.
+- **Couleurs néon** : vert, bleu, violet, rose, orange ou citron, au choix dans **Réglages**.
+- **Boutons à ton goût** (nouveau) : en relief 3D, arrondis, en pilules ou carrés, et de la couleur que tu veux, au choix dans **Réglages**.
 - **Digispark** (nouveau) : ta clé se branche au PC par un Digispark, sans keyer K3NG.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
@@ -128,7 +129,8 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 - **Plain-language QSO in French** (*QSO clair français*, new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
 - **Traditional CW QSO** (*QSO CW traditionnel*, new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
 - **Statistics** (*Statistiques*, new): score, speed, time and results of your training session. The figures start again from zero when you close the program.
-- **Neon colours** (new): green, blue, purple, pink, orange or lime, chosen in **Réglages** (settings).
+- **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Réglages** (settings).
+- **Buttons your way** (new): raised 3D, rounded, pill or square, in the colour you like, chosen in **Réglages**.
 - **Digispark** (new): plug your paddle or straight key into the PC through a Digispark, no K3NG keyer needed. Pick **DIGISPARK** in **Réglages**. It must run a key-interface sketch that acts as a keyboard (left/right Ctrl) or as a MIDI device (notes 1 and 2, or 0 for a straight key).
 
 ### Contest mode
