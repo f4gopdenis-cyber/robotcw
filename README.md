@@ -1,5 +1,7 @@
 # RobotCW
 
+![RobotCW, apprenez et entraînez-vous à la CW, par F4GOP](images/affiche.jpg)
+
 **Français** · [English](#english)
 
 Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, piloté par un keyer K3NG connecté en port série.
