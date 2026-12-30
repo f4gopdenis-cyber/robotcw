@@ -86,8 +86,8 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 
 Dans **Réglages**, ouvre le menu **Keyer ou Digispark** et choisis **DIGISPARK**. Le son sort du PC et la vitesse se règle dans RobotCW.
 
-- Choisis **Clé double (palettes)** ou **Pioche (clé droite)**.
-- Appuie sur ta clé : RobotCW affiche qu'elle est bien reçue. Sinon, ou si points et traits sont inversés, clique sur **Régler ma clé** et suis les deux consignes.
+- Choisis **Clé double (palettes)** ou **Pioche (clé droite)**. Si points et traits sont à l'envers, choisis **Clé double, points et traits inversés**.
+- Appuie sur ta clé : RobotCW affiche qu'elle est bien reçue. Sinon, clique sur **Régler ma clé** et suis les deux consignes.
 - Le Digispark doit contenir un programme d'interface pour clé, qui se présente comme un clavier (Ctrl gauche et Ctrl droit) ou comme un appareil MIDI (notes 1 et 2, ou 0 pour une pioche).
 - En mode clavier, la clé n'agit que si la fenêtre de RobotCW est au premier plan.
 
