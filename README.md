@@ -53,7 +53,7 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 - Ton texte est libre. Termine chaque message par `K` ou `KN`, bien séparé du mot d'avant.
 - `?` ou `AGN` fait tout répéter. `NAME ?`, `QTH ?` ou `RST ?` fait répéter seulement cette information.
 - Si tu réponds à un mauvais indicatif, la station te redonne le sien.
-- Ton dernier message contient `73` : la station répond `73` et le QSO est terminé.
+- Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
 
 ## Installation
 
