@@ -15,8 +15,18 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Contest** (nouveau) : tu lances CQ, une station prise au hasard te répond en morse par le keyer et vous échangez reports et numéros.
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
+- **Statistiques** (nouveau) : le score, la vitesse, le temps et les résultats de ta session d'entraînement.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
+
+## Statistiques de la session
+
+Clique sur **Statistiques**, à gauche. L'écran donne le score, la vitesse et le temps de toute la session, puis le détail par exercice et la liste des groupes et des QSO terminés. **Retour** te ramène à l'exercice, qui continue pendant ce temps.
+
+- Un groupe ou un QSO est réussi si tu le termines du premier coup, sans erreur, sans faire répéter et sans afficher le texte.
+- La lecture n'a pas de score, puisque tu copies sur papier.
+- Le temps ne compte pas les pauses de plus de 30 secondes.
+- Les chiffres repartent de zéro quand tu fermes le programme.
 
 ## Mode contest
 
@@ -96,6 +106,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, driven 
 - **Contest** (new): you call CQ, a random station answers in Morse through the keyer, and you exchange reports and serial numbers.
 - **Plain-language QSO in French** (*QSO clair français*, new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
 - **Traditional CW QSO** (*QSO CW traditionnel*, new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
+- **Statistics** (*Statistiques*, new): score, speed, time and results of your training session. The figures start again from zero when you close the program.
 
 ### Contest mode
 
