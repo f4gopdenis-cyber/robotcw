@@ -43,7 +43,7 @@ Clique sur **Contest**, à gauche :
 | Toi | `73 TU` |
 | Station | `TU` |
 
-- `F4GOP` est remplacé par ton indicatif, réglé dans `config.cfg`.
+- `F4GOP` est remplacé par ton indicatif, mis dans **Réglages**.
 - `?` ou `AGN` fait répéter la station. Si tu passes un mauvais call, elle répète le sien ; un mauvais numéro, elle répond `NR?`.
 - L'indicatif et le numéro de la station s'affichent à la fin du QSO. Le bouton **Afficher** les montre avant. Le QSO terminé s'efface tout seul quand tu lances le CQ suivant, comme en QSO clair français.
 - Les stations transmettent à la vitesse du keyer. Les curseurs **Espace lettres** et **Espace mots** espacent leurs lettres et leurs mots, en contest comme en QSO clair français. Tous deux se règlent par demi-pas.
@@ -72,14 +72,10 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 Il faut Windows et un keyer K3NG relié au PC (USB-série ou port COM).
 
 1. Télécharge `RobotCW.zip` et décompresse-le.
-2. Ouvre `config.cfg` avec le Bloc-notes et règle le port COM de ton keyer et ton indicatif :
-   ```
-   [default]
-   portcom = com4
-   mycall = F4GOP
-   maxgroup = 10
-   ```
-3. Lance `RobotCW.exe`.
+2. Branche ton keyer et lance `RobotCW.exe`.
+3. Clique sur **Réglages**, à gauche. Mets ton indicatif, puis ouvre le menu et choisis le port COM de ton Arduino ou de ton keyer. Les deux sont gardés pour la prochaine fois.
+
+Si le keyer n'est pas trouvé au démarrage, la page **Réglages** s'ouvre toute seule.
 
 Les fichiers `calls.txt`, `mots.txt`, `citations.txt` et `prefix.txt` contiennent les listes des exercices. Tu peux les modifier, avec un élément par ligne.
 
@@ -119,8 +115,8 @@ Click **Contest** on the left. Send `CQ TEST DE <your call> K`, then `<their cal
 You need Windows and a K3NG keyer connected to the PC (USB-serial or COM port).
 
 1. Download `RobotCW.zip` and unzip it.
-2. Open `config.cfg` in Notepad and set your keyer's COM port (`portcom`) and your callsign (`mycall`).
-3. Run `RobotCW.exe`.
+2. Plug in your keyer and run `RobotCW.exe`.
+3. Click **Réglages** (settings) on the left, enter your callsign, then pick your Arduino's or keyer's COM port from the drop-down menu. Both are remembered.
 
 You can edit the exercise lists (`calls.txt`, `mots.txt`, `citations.txt`, `prefix.txt`), one entry per line.
 
