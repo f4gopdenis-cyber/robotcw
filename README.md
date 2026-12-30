@@ -73,7 +73,7 @@ Il faut Windows et un keyer K3NG relié au PC (USB-série ou port COM).
 
 1. Télécharge `RobotCW.zip` et décompresse-le.
 2. Branche ton keyer et lance `RobotCW.exe`.
-3. Clique sur **Réglages**, à gauche. Mets ton indicatif, puis clique sur le port COM de ton Arduino ou de ton keyer. Les deux sont gardés pour la prochaine fois.
+3. Clique sur **Réglages**, à gauche. Mets ton indicatif, puis ouvre le menu et choisis le port COM de ton Arduino ou de ton keyer. Les deux sont gardés pour la prochaine fois.
 
 Si le keyer n'est pas trouvé au démarrage, la page **Réglages** s'ouvre toute seule.
 
@@ -116,7 +116,7 @@ You need Windows and a K3NG keyer connected to the PC (USB-serial or COM port).
 
 1. Download `RobotCW.zip` and unzip it.
 2. Plug in your keyer and run `RobotCW.exe`.
-3. Click **Réglages** (settings) on the left, enter your callsign, then click your Arduino's or keyer's COM port. Both are remembered.
+3. Click **Réglages** (settings) on the left, enter your callsign, then pick your Arduino's or keyer's COM port from the drop-down menu. Both are remembered.
 
 You can edit the exercise lists (`calls.txt`, `mots.txt`, `citations.txt`, `prefix.txt`), one entry per line.
 
