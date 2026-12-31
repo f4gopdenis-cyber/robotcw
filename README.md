@@ -14,6 +14,8 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 | Windows 7, 8 ou 8.1, ou Windows 32 bits | [RobotCW-Windows7.zip](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) |
 | Linux 64 bits (Ubuntu, Mint, Debian, Fedora...) | [RobotCW-Linux.tar.gz](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz) |
 
+**📖 [Guide d'utilisation en PDF](RobotCW-guide.pdf)** : 19 pages avec tous les écrans, pour installer, régler et utiliser RobotCW.
+
 ## Ce que fait le programme
 
 - **Débutant** : tu apprends la CW lettre par lettre. Le programme commence par deux lettres et en ajoute une quand tu reconnais bien les autres.
@@ -37,6 +39,18 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Windows 7, 8 et Linux** (nouveau) : une version pour chacun, avec les mêmes fonctions.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
+
+## En images
+
+| | |
+|---|---|
+| **Débutant**<br>![Débutant](images/ecran-debutant.png) | **MorseMachine**<br>![MorseMachine](images/ecran-machine.png) |
+| **Manipulation**<br>![Manipulation](images/ecran-manipulation.png) | **Lecture corrigée**<br>![Lecture corrigée](images/ecran-lecture.png) |
+| **Vitesse progressive**<br>![Vitesse progressive](images/ecran-vitesse.png) | **Mon texte**<br>![Mon texte](images/ecran-mon-texte.png) |
+| **QTC du WAE**<br>![QTC du WAE](images/ecran-qtc.png) | **Contest**<br>![Contest](images/ecran-contest.png) |
+| **QSO clair français**<br>![QSO clair français](images/ecran-qso-francais.png) | **QSO CW traditionnel**<br>![QSO CW traditionnel](images/ecran-qso-cw.png) |
+| **Mes progrès (exemple)**<br>![Mes progrès (exemple)](images/ecran-progres.png) | **Mes records (exemple)**<br>![Mes records (exemple)](images/ecran-records.png) |
+| **Réglages**<br>![Réglages](images/ecran-reglages.png) | **Couleurs néon**<br>![Couleurs néon](images/ecran-couleurs.png) |
 
 ## Statistiques de la session
 
@@ -175,6 +189,8 @@ F4GOP
 Morse code (CW) sending, copying and contest trainer for radio amateurs, with a K3NG keyer connected over a serial port, or a key plugged into the PC through a Digispark.
 
 **⬇ Download RobotCW**: [Windows 10 or 11, 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW.zip) · [Windows 7, 8, 8.1 or any 32-bit Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) · [Linux 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz). The interface is available in English, French, Spanish, German and Italian: it follows your system's language, and you can change it at the top of **Settings**.
+
+**📖 [User guide (PDF, in French)](RobotCW-guide.pdf)** · [Screenshots](#en-images)
 
 ### What it does
 
