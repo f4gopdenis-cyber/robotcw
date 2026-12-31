@@ -16,10 +16,15 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 
 ## Ce que fait le programme
 
-- **Débutant** (nouveau) : tu apprends la CW lettre par lettre. Le programme commence par deux lettres et en ajoute une quand tu reconnais bien les autres.
+- **Débutant** : tu apprends la CW lettre par lettre. Le programme commence par deux lettres et en ajoute une quand tu reconnais bien les autres.
 - **Manipulation** : le programme envoie un groupe (chiffres, lettres, indicatifs, faux indicatifs, mots français), que tu renvoies avec ta clé.
 - **Lecture** : le keyer transmet en CW un flux généré par le programme (chiffres, lettres, indicatifs, mots, citations). Le texte reste caché : tu renvoies ce que tu entends avec ta clé, ou tu le tapes au clavier (bouton **Réponse**), et **Corriger** te montre tes fautes.
-- **Vitesse progressive** (nouveau) : en Lecture, **Indicatifs + vite** et **Mots + vite** envoient un indicatif ou un mot à la fois. Tu le tapes au clavier, puis **Entrée**. Juste, le suivant va 1 WPM plus vite ; faux, 1 WPM moins vite. Le départ se fait à la vitesse du curseur, et la série a la longueur du curseur **Groupes**.
+- **Vitesse progressive** : en Lecture, **Indicatifs + vite** et **Mots + vite** envoient un indicatif ou un mot à la fois. Tu le tapes au clavier, puis **Entrée**. Juste, le suivant va 1 WPM plus vite ; faux, 1 WPM moins vite. Le départ se fait à la vitesse du curseur, et la série a la longueur du curseur **Groupes**.
+- **MorseMachine** (nouveau) : une lettre à la fois, sans t'arrêter. Celles que tu rates reviennent plus souvent, et une lettre s'ajoute quand tu connais bien les autres.
+- **Texte clair** (nouveau) : en Lecture, des phrases entières à copier, dans la langue de l'interface. **Corriger** te montre tes fautes.
+- **Mon texte** (nouveau) : en Lecture, colle ton propre texte. Tu peux l'écouter, t'entraîner à le copier, ou en faire un fichier son WAV.
+- **QTC du WAE** (nouveau) : en Lecture, copie des séries de QTC comme dans le contest WAE.
+- **Mes records** (nouveau) : ton meilleur résultat pour chaque exercice, dans **Statistiques**.
 - **Contest** (nouveau) : tu lances CQ, une station prise au hasard te répond en morse par le keyer et vous échangez reports et numéros. Chaque station a sa vitesse et sa tonalité.
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
@@ -53,6 +58,35 @@ Clique sur **Débutant**, à gauche, puis sur **Commencer**.
 - Avec 18 réponses justes sur les 20 dernières, une lettre s'ajoute. Il y a 38 leçons, chiffres compris, et ta leçon est gardée pour la prochaine fois.
 - Les flèches **<** et **>** changent de leçon si tu connais déjà des lettres.
 - Garde une vitesse d'environ 20 WPM : on retient alors la musique de la lettre, au lieu de compter les points.
+
+## MorseMachine
+
+Clique sur **MorseMachine**, à gauche, puis sur **Commencer**. Réponds avec ta clé, au clavier ou à la souris.
+
+- La barre sous chaque lettre montre sa difficulté : plus elle est longue, plus la lettre revient. Elle raccourcit à chaque bonne réponse.
+- Quand toutes les barres sont courtes, une lettre s'ajoute. Si tu connais déjà la CW, clique sur **>** pour en ajouter tout de suite.
+- Tes lettres et leurs barres sont gardées pour la prochaine fois.
+
+## Mon texte
+
+Dans **Lecture**, clique sur **Mon texte** et colle ton texte avec Ctrl+V.
+
+- **Écouter** le transmet en morse, le texte reste affiché.
+- **M'entraîner** le cache : copie-le, puis clique sur **Corriger**.
+- **Créer un fichier son** fait un fichier WAV, à la vitesse et avec les espaces réglés en bas. Tu peux le mettre sur ton téléphone.
+
+## QTC du WAE
+
+Dans **Lecture**, clique sur **QTC du WAE**. La station annonce sa série, comme `QTC 3/10` : troisième série, dix QTC. Elle passe ensuite les QTC un par un. Tape l'heure, l'indicatif et le numéro, comme `1332 S59XYZ 112`, puis **Entrée** pour avoir le suivant. Le curseur **Groupes** règle le nombre de QTC, dix au plus.
+
+## Mes records
+
+Clique sur **Statistiques**, puis sur **Mes records**.
+
+- Manipulation et Lecture : points = vitesse x réussite. 20 WPM avec 90 % de juste font 18 points. La série doit avoir au moins 5 groupes, sans rien faire répéter.
+- **+ vite** : la vitesse la plus haute réussie, avec les mêmes conditions.
+- MorseMachine : le plus de lettres justes d'affilée. Contest : le meilleur nombre de QSO à l'heure, à partir de 5 QSO.
+- **Mon texte** ne compte pas, puisque tu le connais déjà.
 
 ## Mode contest
 
@@ -147,7 +181,12 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 - **Beginner** (new): learn Morse one letter at a time (Koch method). You start with two letters and a new one is added once you get 18 of the last 20 right. Answer with your key, the keyboard or the mouse.
 - **Sending**: the program sends a group (numbers, letters, callsigns, fake callsigns, French words) and you send it back with your key.
 - **Copying**: the keyer sends CW generated by the program (numbers, letters, callsigns, words, quotes) for you to copy by ear. The text stays hidden: send back what you hear with your key, or type it (**Answer** button), then **Check** shows your mistakes.
-- **Rising speed** (new): in Copying, **Callsigns + speed** and **Words + speed** send one callsign or word at a time. Type it and press **Enter**. If you are right, the next one is 1 WPM faster; if not, 1 WPM slower.
+- **Rising speed**: in Copying, **Callsigns + speed** and **Words + speed** send one callsign or word at a time. Type it and press **Enter**. If you are right, the next one is 1 WPM faster; if not, 1 WPM slower.
+- **MorseMachine** (new): one letter at a time, without stopping. The ones you miss come back more often, and a new letter is added once you know the others.
+- **Plain text** (new): in Copying, whole sentences in the language of the interface, with your mistakes shown.
+- **My text** (new): in Copying, paste your own text to listen to it, practise copying it, or turn it into a WAV sound file.
+- **WAE QTCs** (new): in Copying, copy QTC series as in the WAE contest: time, callsign and number.
+- **My records** (new): your best result for each exercise, in **Statistics**.
 - **Contest** (new): you call CQ, a random station answers in Morse through the keyer, and you exchange reports and serial numbers. Each station has its own speed and pitch; with a Digispark, up to three can call at once.
 - **Plain French QSO** (new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
 - **Traditional CW QSO** (new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
