@@ -14,7 +14,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 | Windows 7, 8 ou 8.1, ou Windows 32 bits | [RobotCW-Windows7.zip](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) |
 | Linux 64 bits (Ubuntu, Mint, Debian, Fedora...) | [RobotCW-Linux.tar.gz](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz) |
 
-**📖 [Guide d'utilisation en PDF](RobotCW-guide.pdf)** : 19 pages avec tous les écrans, pour installer, régler et utiliser RobotCW.
+**📖 [Guide d'utilisation en PDF](RobotCW-guide.pdf)** : 19 pages avec tous les écrans, pour installer, régler et utiliser RobotCW. Il est aussi dans le programme : clique sur **Guide (PDF)**, à gauche.
 
 ## Ce que fait le programme
 
@@ -30,6 +30,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Contest** (nouveau) : tu lances CQ, une station prise au hasard te répond en morse par le keyer et vous échangez reports et numéros. Chaque station a sa vitesse et sa tonalité.
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
+- **Vitesse station** (nouveau) : en Contest et en QSO, un curseur règle la vitesse de la station qui te répond, sans changer la tienne.
 - **Statistiques** : le score, la vitesse, le temps et les résultats de ta session, et tes progrès jour après jour.
 - **Points faibles** (nouveau) : les lettres et les chiffres que tu rates reviennent plus souvent dans les exercices.
 - **Cinq langues** (nouveau) : français, anglais, espagnol, allemand et italien, au choix en haut de **Réglages**. Au premier lancement, RobotCW prend la langue du système. Les mots, les citations et le QSO clair français restent en français.
@@ -120,7 +121,7 @@ Clique sur **Contest**, à gauche :
 - `F4GOP` est remplacé par ton indicatif, mis dans **Réglages**.
 - `?` ou `AGN` fait répéter la station. Si tu passes un mauvais call, elle répète le sien ; un mauvais numéro, elle répond `NR?`.
 - L'indicatif et le numéro de la station s'affichent à la fin du QSO. Le bouton **Afficher** les montre avant. Le QSO terminé s'efface tout seul quand tu lances le CQ suivant, comme en QSO clair français.
-- Les stations transmettent un peu plus lentement ou un peu plus vite que toi, chacune avec sa tonalité. Ta clé garde ta vitesse.
+- Le curseur **Vitesse station**, en bas à droite, règle la vitesse des stations. Chacune va un peu plus lentement ou un peu plus vite que ce réglage, avec sa tonalité. Ta clé garde ta vitesse. Tant que tu n'y touches pas, il suit ta vitesse.
 - Avec un Digispark, plusieurs stations peuvent t'appeler en même temps : le bouton en haut à droite choisit 1, 2 ou 3 au plus. Passe l'indicatif de l'une d'elles pour continuer avec elle. Un bout d'indicatif suivi de `?`, comme `F5?`, ne fait répéter que celles qui le contiennent.
 - Les curseurs **Espace lettres** et **Espace mots** espacent leurs lettres et leurs mots, en contest comme en QSO clair français. Tous deux se règlent par demi-pas.
 
@@ -131,6 +132,8 @@ Clique sur **Contest**, à gauche :
 Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La station répond, puis donne son report, sa ville et son prénom, et ensuite son poste, son antenne et la météo.
 
 - Ton texte est libre : la station répond quand tu termines par `K`, séparé du mot d'avant.
+- Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
+- Si tu passes un mauvais indicatif, la station ne répond pas. Renvoie ton message avec le bon.
 - Si tu envoies `NOM DENIS`, elle t'appelle par ton prénom.
 - `?` fait répéter la station. Le bouton **Afficher** montre son texte.
 
@@ -140,7 +143,8 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 
 - Ton texte est libre. Termine chaque message par `K` ou `KN`, bien séparé du mot d'avant.
 - `?` ou `AGN` fait tout répéter. `NAME ?`, `QTH ?` ou `RST ?` fait répéter seulement cette information.
-- Si tu réponds à un mauvais indicatif, la station te redonne le sien.
+- Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
+- Si tu passes un mauvais indicatif, la station ne répond pas. Renvoie ton message avec le bon.
 - Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
 
 ## Clé branchée par un Digispark
@@ -190,7 +194,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 
 **⬇ Download RobotCW**: [Windows 10 or 11, 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW.zip) · [Windows 7, 8, 8.1 or any 32-bit Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) · [Linux 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz). The interface is available in English, French, Spanish, German and Italian: it follows your system's language, and you can change it at the top of **Settings**.
 
-**📖 [User guide (PDF, in French)](RobotCW-guide.pdf)** · [Screenshots](#en-images)
+**📖 [User guide (PDF, in French)](RobotCW-guide.pdf)**, also in the program (**Guide** button) · [Screenshots](#en-images)
 
 ### What it does
 
@@ -206,6 +210,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 - **Contest** (new): you call CQ, a random station answers in Morse through the keyer, and you exchange reports and serial numbers. Each station has its own speed and pitch; with a Digispark, up to three can call at once.
 - **Plain French QSO** (new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
 - **Traditional CW QSO** (new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
+- **Station speed** (new): in Contest and QSO modes, a slider sets the speed of the station that answers you, without changing yours. In QSO modes, the station does not answer if you send the wrong callsign.
 - **Statistics**: score, speed, time and results of your session, plus your progress day by day (**My progress**).
 - **Weak spots** (new): the characters you miss come back more often in the exercises.
 - **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Settings**.
