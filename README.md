@@ -133,8 +133,8 @@ Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La s
 
 - Ton texte est libre : la station répond quand tu termines par `K`, séparé du mot d'avant.
 - Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
-- Si tu passes un mauvais indicatif, la station ne répond pas. Renvoie ton message avec le bon.
-- Si tu envoies `NOM DENIS`, elle t'appelle par ton prénom.
+- Si tu passes un mauvais indicatif, la station te coupe tout de suite et redonne le sien. Recommence avec le bon.
+- Si tu envoies `NOM DENIS` et qu'elle l'a bien reçu, elle reprend ton prénom dans ses messages. Sinon, elle dit `CHER OM`.
 - `?` fait répéter la station. Le bouton **Afficher** montre son texte.
 
 ## QSO CW traditionnel
@@ -144,7 +144,7 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 - Ton texte est libre. Termine chaque message par `K` ou `KN`, bien séparé du mot d'avant.
 - `?` ou `AGN` fait tout répéter. `NAME ?`, `QTH ?` ou `RST ?` fait répéter seulement cette information.
 - Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
-- Si tu passes un mauvais indicatif, la station ne répond pas. Renvoie ton message avec le bon.
+- Si tu passes un mauvais indicatif, la station te coupe tout de suite et redonne le sien. Recommence avec le bon.
 - Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
 
 ## Clé branchée par un Digispark
@@ -210,7 +210,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 - **Contest** (new): you call CQ, a random station answers in Morse through the keyer, and you exchange reports and serial numbers. Each station has its own speed and pitch; with a Digispark, up to three can call at once.
 - **Plain French QSO** (new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
 - **Traditional CW QSO** (new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
-- **Station speed** (new): in Contest and QSO modes, a slider sets the speed of the station that answers you, without changing yours. In QSO modes, the station does not answer if you send the wrong callsign.
+- **Station speed** (new): in Contest and QSO modes, a slider sets the speed of the station that answers you, without changing yours. In QSO modes, the station breaks in at once if you send the wrong callsign.
 - **Statistics**: score, speed, time and results of your session, plus your progress day by day (**My progress**).
 - **Weak spots** (new): the characters you miss come back more often in the exercises.
 - **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Settings**.
