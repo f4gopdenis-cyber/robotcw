@@ -139,14 +139,14 @@ Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La s
 - Si tu envoies `NOM DENIS` ou `MON NOM EST DENIS` et qu'elle l'a bien reçu, elle reprend ton prénom dans ses messages. Sinon, elle dit `CHER OM`.
 - Finis par `73 TU`, sans `K` : la station te remercie tout de suite. Envoie ensuite `EE`, elle te répond `EE`.
 - Coche **Réponses variées**, en haut, pour un correspondant moins prévisible : il change ses phrases, te fait parfois répéter ton QTH, ton report ou ton prénom, ou te pose une question. Réponds ce que tu veux, puis `K`. Case décochée, il garde toujours le même déroulé.
-- `?` fait répéter la station. Le bouton **Afficher** montre son texte.
+- `?` fait tout répéter. `REPETEZ VOTRE QTH ?`, `VOTRE NOM ?` ou `VOTRE REPORT ?` fait répéter seulement cette information. Le bouton **Afficher** montre le texte de la station.
 
 ## QSO CW traditionnel
 
 Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`.
 
 - Ton texte est libre. Termine chaque message par `K` ou `KN`, bien séparé du mot d'avant.
-- `?` ou `AGN` fait tout répéter. `NAME ?`, `QTH ?` ou `RST ?` fait répéter seulement cette information.
+- `?` ou `AGN` fait tout répéter. `PSE RPT UR QTH ?`, `UR NAME AGN ?` ou `RST ?` fait répéter seulement cette information.
 - Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
 - Si tu passes un mauvais indicatif, la station te coupe tout de suite et redonne le sien. Recommence avec le bon.
 - Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
