@@ -29,6 +29,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Mes records** (nouveau) : ton meilleur résultat pour chaque exercice, dans **Statistiques**.
 - **Contest** (nouveau) : tu lances CQ, une station prise au hasard te répond en morse par le keyer et vous échangez reports et numéros. Chaque station a sa vitesse et sa tonalité.
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
+- **Réponses variées** (nouveau) : en QSO clair français, une case à cocher pour que le correspondant change ses phrases, te fasse parfois répéter ou te pose une question.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
 - **Vitesse station** (nouveau) : en Contest et en QSO, un curseur règle la vitesse de la station qui te répond, sans changer la tienne.
 - **Statistiques** : le score, la vitesse, le temps et les résultats de ta session, et tes progrès jour après jour.
@@ -137,6 +138,7 @@ Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La s
 - Après sa réponse, ton premier message s'affiche en haut, à suivre en manipulant : `BJR CHER OM VOTRE REPORT EST ... = MON QTH ... = MON PRENOM EST ... HW ? K`. Remplace les points.
 - Si tu envoies `NOM DENIS` ou `MON NOM EST DENIS` et qu'elle l'a bien reçu, elle reprend ton prénom dans ses messages. Sinon, elle dit `CHER OM`.
 - Finis par `73 TU`, sans `K` : la station te remercie tout de suite. Envoie ensuite `EE`, elle te répond `EE`.
+- Coche **Réponses variées**, en haut, pour un correspondant moins prévisible : il change ses phrases, te fait parfois répéter ton QTH, ton report ou ton prénom, ou te pose une question. Réponds ce que tu veux, puis `K`. Case décochée, il garde toujours le même déroulé.
 - `?` fait répéter la station. Le bouton **Afficher** montre son texte.
 
 ## QSO CW traditionnel
