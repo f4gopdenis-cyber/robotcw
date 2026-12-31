@@ -134,6 +134,7 @@ Clique sur **QSO clair français**, à gauche, et lance `CQ CQ DE F4GOP K`. La s
 - Ton texte est libre : la station répond quand tu termines par `K`, séparé du mot d'avant.
 - Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
 - Si tu passes un mauvais indicatif, la station te coupe tout de suite et redonne le sien. Recommence avec le bon.
+- Après sa réponse, ton premier message s'affiche en haut, à suivre en manipulant : `BJR CHER OM VOTRE REPORT EST ... = MON QTH ... = MON PRENOM EST ... HW ? K`. Remplace les points.
 - Si tu envoies `NOM DENIS` ou `MON NOM EST DENIS` et qu'elle l'a bien reçu, elle reprend ton prénom dans ses messages. Sinon, elle dit `CHER OM`.
 - `?` fait répéter la station. Le bouton **Afficher** montre son texte.
 
