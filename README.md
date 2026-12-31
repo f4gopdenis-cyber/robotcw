@@ -6,7 +6,13 @@
 
 Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, avec un keyer K3NG connecté en port série ou une clé branchée au PC par un Digispark.
 
-**[⬇ Télécharger RobotCW pour Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest)** : prendre `RobotCW.zip`.
+**⬇ Télécharger RobotCW**
+
+| Ton ordinateur | Fichier |
+|---|---|
+| Windows 10 ou 11 (64 bits) | [RobotCW.zip](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW.zip) |
+| Windows 7, 8 ou 8.1, ou Windows 32 bits | [RobotCW-Windows7.zip](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) |
+| Linux 64 bits (Ubuntu, Mint, Debian, Fedora...) | [RobotCW-Linux.tar.gz](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz) |
 
 ## Ce que fait le programme
 
@@ -18,9 +24,11 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
 - **Statistiques** : le score, la vitesse, le temps et les résultats de ta session, et tes progrès jour après jour.
 - **Points faibles** (nouveau) : les lettres et les chiffres que tu rates reviennent plus souvent dans les exercices.
+- **Cinq langues** (nouveau) : français, anglais, espagnol, allemand et italien, au choix en haut de **Réglages**. Au premier lancement, RobotCW prend la langue du système. Les mots, les citations et le QSO clair français restent en français.
 - **Couleurs néon** : vert, bleu, violet, rose, orange ou citron, au choix dans **Réglages**.
 - **Boutons à ton goût** (nouveau) : en relief 3D, arrondis, en pilules ou carrés, au choix dans **Réglages**. Un clic droit sur un bouton lui donne la couleur que tu veux.
 - **Digispark** (nouveau) : ta clé se branche au PC par un Digispark, sans keyer K3NG.
+- **Windows 7, 8 et Linux** (nouveau) : une version pour chacun, avec les mêmes fonctions.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
 
@@ -97,13 +105,23 @@ Dans **Réglages**, ouvre le menu **Keyer ou Digispark** et choisis **DIGISPARK*
 
 ## Installation
 
-Il faut Windows, et un keyer K3NG relié au PC (USB-série ou port COM) ou une clé branchée par un Digispark.
+Il faut un PC sous Windows (7 ou plus récent) ou Linux, et un keyer K3NG relié au PC (USB-série ou port COM) ou une clé branchée par un Digispark.
 
-1. Télécharge `RobotCW.zip` et décompresse-le.
+1. Télécharge le fichier de ton système, dans le tableau en haut de cette page, et décompresse-le.
 2. Branche ton keyer et lance `RobotCW.exe`.
 3. Clique sur **Réglages**, à gauche. Mets ton indicatif, puis ouvre le menu et choisis le port COM de ton Arduino ou de ton keyer. Les deux sont gardés pour la prochaine fois.
 
 Si le keyer n'est pas trouvé au démarrage, la page **Réglages** s'ouvre toute seule.
+
+### Sous Windows 7
+
+Windows 7 doit avoir son Service Pack 1. Tout marche comme sur les autres Windows.
+
+### Sous Linux
+
+1. Décompresse `RobotCW-Linux.tar.gz` et lance `RobotCW-Linux`, dans le dossier `RobotCW`.
+2. Le port du keyer s'appelle `/dev/ttyUSB0` ou `/dev/ttyACM0`, à choisir dans **Réglages**.
+3. Si l'accès au port est refusé, tape `sudo usermod -aG dialout $USER` dans un terminal, puis redémarre le PC. C'est à faire une seule fois.
 
 Les fichiers `calls.txt`, `mots.txt`, `citations.txt` et `prefix.txt` contiennent les listes des exercices. Tu peux les modifier, avec un élément par ligne.
 
@@ -121,21 +139,21 @@ F4GOP
 
 Morse code (CW) sending, copying and contest trainer for radio amateurs, with a K3NG keyer connected over a serial port, or a key plugged into the PC through a Digispark.
 
-**[⬇ Download RobotCW for Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest)**: get `RobotCW.zip`. The program's interface is in French.
+**⬇ Download RobotCW**: [Windows 10 or 11, 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW.zip) · [Windows 7, 8, 8.1 or any 32-bit Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) · [Linux 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz). The interface is available in English, French, Spanish, German and Italian: it follows your system's language, and you can change it at the top of **Settings**.
 
 ### What it does
 
-- **Beginner** (*Débutant*, new): learn Morse one letter at a time (Koch method). You start with two letters and a new one is added once you get 18 of the last 20 right. Answer with your key, the keyboard or the mouse.
-- **Sending** (*Manipulation*): the program sends a group (numbers, letters, callsigns, fake callsigns, French words) and you send it back with your key.
-- **Copying** (*Lecture*): the keyer sends CW generated by the program (numbers, letters, callsigns, words, quotes) for you to copy by ear. The text stays hidden: send back what you hear with your key, or type it (*Réponse* button), then **Corriger** shows your mistakes.
+- **Beginner** (new): learn Morse one letter at a time (Koch method). You start with two letters and a new one is added once you get 18 of the last 20 right. Answer with your key, the keyboard or the mouse.
+- **Sending**: the program sends a group (numbers, letters, callsigns, fake callsigns, French words) and you send it back with your key.
+- **Copying**: the keyer sends CW generated by the program (numbers, letters, callsigns, words, quotes) for you to copy by ear. The text stays hidden: send back what you hear with your key, or type it (**Answer** button), then **Check** shows your mistakes.
 - **Contest** (new): you call CQ, a random station answers in Morse through the keyer, and you exchange reports and serial numbers. Each station has its own speed and pitch; with a Digispark, up to three can call at once.
-- **Plain-language QSO in French** (*QSO clair français*, new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
-- **Traditional CW QSO** (*QSO CW traditionnel*, new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
-- **Statistics** (*Statistiques*): score, speed, time and results of your session, plus your progress day by day (*Mes progrès*).
+- **Plain French QSO** (new): you call CQ and a French station holds a full QSO with you through the keyer. Your text is free; end each message with `K`.
+- **Traditional CW QSO** (new): an on-air style QSO with abbreviations, Q codes, RST, NAME, QTH, RIG, ANT, WX and 73, with French and foreign stations. End each over with `K` or `KN`; send `?` for a full repeat, or `NAME ?` / `QTH ?` for just that item.
+- **Statistics**: score, speed, time and results of your session, plus your progress day by day (**My progress**).
 - **Weak spots** (new): the characters you miss come back more often in the exercises.
-- **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Réglages** (settings).
-- **Buttons your way** (new): raised 3D, rounded, pill or square, chosen in **Réglages**. Right-click any button to give it the colour you like.
-- **Digispark** (new): plug your paddle or straight key into the PC through a Digispark, no K3NG keyer needed. Pick **DIGISPARK** in **Réglages**. It must run a key-interface sketch that acts as a keyboard (left/right Ctrl) or as a MIDI device (notes 1 and 2, or 0 for a straight key).
+- **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Settings**.
+- **Buttons your way** (new): raised 3D, rounded, pill or square, chosen in **Settings**. Right-click any button to give it the colour you like.
+- **Digispark** (new): plug your paddle or straight key into the PC through a Digispark, no K3NG keyer needed. Pick **DIGISPARK** in **Settings**. It must run a key-interface sketch that acts as a keyboard (left/right Ctrl) or as a MIDI device (notes 1 and 2, or 0 for a straight key).
 
 ### Contest mode
 
@@ -145,17 +163,19 @@ Click **Contest** on the left. Send `CQ TEST DE <your call> K`, then `<their cal
 
 ### Installation
 
-You need Windows, and a K3NG keyer connected to the PC (USB-serial or COM port) or a key plugged in through a Digispark.
+You need a PC running Windows (7 or later) or Linux, and a K3NG keyer connected to the PC (USB-serial or COM port) or a key plugged in through a Digispark.
 
-1. Download `RobotCW.zip` and unzip it.
-2. Plug in your keyer and run `RobotCW.exe`.
-3. Click **Réglages** (settings) on the left, enter your callsign, then pick your Arduino's or keyer's COM port from the drop-down menu. Both are remembered.
+1. Download the file for your system (links above) and unpack it.
+2. Plug in your keyer and run `RobotCW.exe`, or `RobotCW-Linux` on Linux.
+3. Click **Settings** on the left, enter your callsign, then pick your Arduino's or keyer's COM port from the drop-down menu. Both are remembered.
+
+On Linux, if access to the port is refused, run `sudo usermod -aG dialout $USER` once and restart the PC.
 
 You can edit the exercise lists (`calls.txt`, `mots.txt`, `citations.txt`, `prefix.txt`), one entry per line.
 
 ### Updates
 
-From version 2.3.0, the program tells you at startup when a newer version is available and installs it if you click **Installer**. Your `config.cfg` and lists are left alone. If you have an older version, download 2.3.0 by hand once.
+From version 2.3.0, the program tells you at startup when a newer version is available and installs it if you click **Install**. Your `config.cfg` and lists are left alone. If you have an older version, download 2.3.0 by hand once.
 
 ### Author
 
