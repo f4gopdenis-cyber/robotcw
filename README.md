@@ -29,7 +29,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Mes records** (nouveau) : ton meilleur résultat pour chaque exercice, dans **Statistiques**.
 - **Contest** (nouveau) : tu lances CQ, une station prise au hasard te répond en morse par le keyer et vous échangez reports et numéros. Chaque station a sa vitesse et sa tonalité.
 - **QSO clair français** (nouveau) : tu lances CQ et une station française mène avec toi un QSO complet en clair, en morse par le keyer.
-- **Réponses variées** (nouveau) : en QSO clair français, une case à cocher pour que le correspondant change ses phrases, te fasse parfois répéter ou te pose une question.
+- **Réponses variées** (nouveau) : dans les deux QSO, une case à cocher pour que le correspondant change ses phrases, te fasse parfois répéter ou te pose une question.
 - **QSO CW traditionnel** (nouveau) : un QSO comme sur l'air, avec abréviations, code Q, RST, NAME, QTH, RIG, ANT, WX et 73, avec des stations françaises et étrangères.
 - **Vitesse station** (nouveau) : en Contest et en QSO, un curseur règle la vitesse de la station qui te répond, sans changer la tienne.
 - **Statistiques** : le score, la vitesse, le temps et les résultats de ta session, et tes progrès jour après jour.
@@ -150,6 +150,7 @@ Clique sur **QSO CW traditionnel**, à gauche, et lance `CQ CQ DE F4GOP F4GOP K`
 - Le curseur **Vitesse station**, en bas à droite, règle la vitesse de la station, sans changer la tienne.
 - Si tu passes un mauvais indicatif, la station te coupe tout de suite et redonne le sien. Recommence avec le bon.
 - Après son matériel et sa météo, la station finit par `HW ?` et te laisse conclure. Termine par `73 TU` : elle te remercie, envoie ses `73` et le QSO est terminé.
+- Coche **Réponses variées**, en haut : la station change ses phrases, te demande parfois de répéter (`PSE RPT UR QTH ?`) ou te pose une question (`WHAT KEY U USE ?`). Réponds ce que tu veux, puis `K`. Chaque QSO a sa propre case.
 
 ## Clé branchée par un Digispark
 
