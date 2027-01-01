@@ -4,7 +4,7 @@
 
 **Français** · [English](#english)
 
-Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, avec un keyer K3NG connecté en port série ou une clé branchée au PC par un Digispark.
+Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioamateurs, avec un keyer K3NG connecté en port série, une clé branchée au PC par un Digispark, ou une clé branchée directement sur la prise micro.
 
 **⬇ Télécharger RobotCW**
 
@@ -14,7 +14,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 | Windows 7, 8 ou 8.1, ou Windows 32 bits | [RobotCW-Windows7.zip](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) |
 | Linux 64 bits (Ubuntu, Mint, Debian, Fedora...) | [RobotCW-Linux.tar.gz](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz) |
 
-**📖 [Guide d'utilisation en PDF](RobotCW-guide.pdf)** : 19 pages avec tous les écrans, pour installer, régler et utiliser RobotCW. Il est aussi dans le programme : clique sur **Guide (PDF)**, à gauche.
+**📖 [Guide d'utilisation en PDF](RobotCW-guide.pdf)** : 20 pages avec tous les écrans, pour installer, régler et utiliser RobotCW. Il est aussi dans le programme : clique sur **Guide (PDF)**, à gauche.
 
 ## Ce que fait le programme
 
@@ -38,6 +38,7 @@ Entraîneur de manipulation, de lecture et de contest en morse (CW) pour radioam
 - **Couleurs néon** : vert, bleu, violet, rose, orange ou citron, au choix dans **Réglages**.
 - **Boutons à ton goût** (nouveau) : en relief 3D, arrondis, en pilules ou carrés, au choix dans **Réglages**. Un clic droit sur un bouton lui donne la couleur que tu veux.
 - **Digispark** (nouveau) : ta clé se branche au PC par un Digispark, sans keyer K3NG.
+- **Clé sur la prise micro** (nouveau) : ta clé se branche directement sur l'entrée micro du PC, sans keyer ni Digispark. Le programme fait les points, les traits et le son.
 - **Windows 7, 8 et Linux** (nouveau) : une version pour chacun, avec les mêmes fonctions.
 
 Une note est calculée en fin de série de manipulation. En contest, un bilan donne le nombre de QSO, le rythme à l'heure et les erreurs.
@@ -52,7 +53,8 @@ Une note est calculée en fin de série de manipulation. En contest, un bilan do
 | **QTC du WAE**<br>![QTC du WAE](images/ecran-qtc.png) | **Contest**<br>![Contest](images/ecran-contest.png) |
 | **QSO clair français**<br>![QSO clair français](images/ecran-qso-francais.png) | **QSO CW traditionnel**<br>![QSO CW traditionnel](images/ecran-qso-cw.png) |
 | **Mes progrès (exemple)**<br>![Mes progrès (exemple)](images/ecran-progres.png) | **Mes records (exemple)**<br>![Mes records (exemple)](images/ecran-records.png) |
-| **Réglages**<br>![Réglages](images/ecran-reglages.png) | **Couleurs néon**<br>![Couleurs néon](images/ecran-couleurs.png) |
+| **Réglages**<br>![Réglages](images/ecran-reglages.png) | **Clé sur la prise micro**<br>![Clé sur la prise micro](images/ecran-prise-micro.png) |
+| **Couleurs néon**<br>![Couleurs néon](images/ecran-couleurs.png) | |
 
 ## Statistiques de la session
 
@@ -161,9 +163,31 @@ Dans **Réglages**, ouvre le menu **Keyer ou Digispark** et choisis **DIGISPARK*
 - Le Digispark doit contenir un programme d'interface pour clé, qui se présente comme un clavier (Ctrl gauche et Ctrl droit) ou comme un appareil MIDI (notes 1 et 2, ou 0 pour une pioche).
 - En mode clavier, la clé n'agit que si la fenêtre de RobotCW est au premier plan.
 
+## Clé branchée sur la prise micro
+
+C'est tout nouveau : dis à F4GOP si ça marche chez toi, et avec quel PC.
+
+| Jack 3,5 mm stéréo | Clé double | Pioche |
+|---|---|---|
+| Pointe | Points | Le contact |
+| Anneau | Traits | Rien |
+| Corps (masse) | Commun | Commun |
+
+> ⚠️ Branche seulement la clé, jamais le poste. Aucune tension ne doit arriver sur la prise micro.
+
+1. Branche le jack à fond avant de lancer RobotCW. Si Windows demande ce que c'est, réponds « Microphone ».
+2. Dans **Réglages**, ouvre le menu **Keyer ou Digispark** et choisis **Entrée son** avec le nom de ton micro.
+3. Choisis **Clé double (palettes)** ou **Pioche (clé droite)**, puis manipule : RobotCW affiche que ta clé est bien reçue.
+
+- La clé double demande une entrée micro stéréo. Beaucoup de portables et de petites cartes son USB ont une entrée mono : prends alors un Digispark.
+- Si la clé est mal reçue, mets le volume du micro à fond dans Windows et coupe ses « améliorations audio ».
+- Ne débranche pas le jack pendant que RobotCW tourne. S'il n'y a plus rien, redémarre le PC, puis rebranche le jack.
+- Tu as un keyer électronique ? Choisis **Sortie manipulation** ou **Sortie casque du keyer**.
+- Sous Linux, choisis d'abord le micro dans les réglages du son du système.
+
 ## Installation
 
-Il faut un PC sous Windows (7 ou plus récent) ou Linux, et un keyer K3NG relié au PC (USB-série ou port COM) ou une clé branchée par un Digispark.
+Il faut un PC sous Windows (7 ou plus récent) ou Linux, et un keyer K3NG relié au PC (USB-série ou port COM) ou une clé branchée par un Digispark ou sur la prise micro.
 
 1. Télécharge le fichier de ton système, dans le tableau en haut de cette page, et décompresse-le.
 2. Branche ton keyer et lance `RobotCW.exe`.
@@ -195,7 +219,7 @@ F4GOP
 
 ## English
 
-Morse code (CW) sending, copying and contest trainer for radio amateurs, with a K3NG keyer connected over a serial port, or a key plugged into the PC through a Digispark.
+Morse code (CW) sending, copying and contest trainer for radio amateurs, with a K3NG keyer connected over a serial port, a key plugged into the PC through a Digispark, or a key plugged straight into the microphone jack.
 
 **⬇ Download RobotCW**: [Windows 10 or 11, 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW.zip) · [Windows 7, 8, 8.1 or any 32-bit Windows](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Windows7.zip) · [Linux 64-bit](https://github.com/f4gopdenis-cyber/robotcw/releases/latest/download/RobotCW-Linux.tar.gz). The interface is available in English, French, Spanish, German and Italian: it follows your system's language, and you can change it at the top of **Settings**.
 
@@ -221,6 +245,7 @@ Morse code (CW) sending, copying and contest trainer for radio amateurs, with a 
 - **Neon colours**: green, blue, purple, pink, orange or lime, chosen in **Settings**.
 - **Buttons your way** (new): raised 3D, rounded, pill or square, chosen in **Settings**. Right-click any button to give it the colour you like.
 - **Digispark** (new): plug your paddle or straight key into the PC through a Digispark, no K3NG keyer needed. Pick **DIGISPARK** in **Settings**. It must run a key-interface sketch that acts as a keyboard (left/right Ctrl) or as a MIDI device (notes 1 and 2, or 0 for a straight key).
+- **Key on the microphone jack** (new): plug your paddle or straight key straight into the PC's microphone input, no keyer needed. Tip: dits (or the straight key), ring: dahs, sleeve: common. Plug it in before starting RobotCW, then pick **Sound input** in **Settings**. A paddle needs a stereo microphone input. Plug in only the key, never your transceiver. If it stops responding, restart the PC and plug the jack back in. Please tell F4GOP whether it works on your PC.
 
 ### Contest mode
 
@@ -230,7 +255,7 @@ Click **Contest** on the left. Send `CQ TEST DE <your call> K`, then `<their cal
 
 ### Installation
 
-You need a PC running Windows (7 or later) or Linux, and a K3NG keyer connected to the PC (USB-serial or COM port) or a key plugged in through a Digispark.
+You need a PC running Windows (7 or later) or Linux, and a K3NG keyer connected to the PC (USB-serial or COM port) or a key plugged in through a Digispark or the microphone jack.
 
 1. Download the file for your system (links above) and unpack it.
 2. Plug in your keyer and run `RobotCW.exe`, or `RobotCW-Linux` on Linux.
